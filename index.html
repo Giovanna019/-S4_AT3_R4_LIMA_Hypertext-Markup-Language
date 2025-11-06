@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Inscrição - Workshop de Desenvolvimento Web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Formulário de Inscrição para Workshop de Desenvolvimento Web</h1>
+
+        <form action="#" method="POST">
+
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required maxlength="100" placeholder="Digite seu nome completo">
+             
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade" required maxlength="50" placeholder="Digite sua cidade">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required 
+                       placeholder="exemplo@dominio.com"
+                       pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                       title="Digite um e-mail válido (ex: exemplo@dominio.com)">
+          
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required
+                       placeholder="(99) 99999-9999"
+                       pattern="\(\d{2}\)\s9\d{4}-\d{4}"
+                       title="Formato esperado: (99) 99999-9999">
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações Adicionais</legend>
+
+                <label for="documento">Documento de Identidade (PDF, JPG ou PNG):</label>
+                <input type="file" id="documento" name="documento" accept=".pdf,.jpg,.png" required>
+
+                <label for="faixa">Faixa Etária:</label>
+                <select id="faixa" name="faixa" required>
+                    <option value="">Selecione</option>
+                    <option value="18-25">18 a 25 anos</option>
+                    <option value="26-35">26 a 35 anos</option>
+                    <option value="36-45">36 a 45 anos</option>
+                    <option value="46+">Acima de 46 anos</option>
+                </select>
+
+                <label for="area">Área de Interesse:</label>
+                <select id="area" name="area" required>
+                    <option value="">Selecione</option>
+                    <option value="frontend">Front-End</option>
+                    <option value="backend">Back-End</option>
+                    <option value="fullstack">Full Stack</option>
+                    <option value="uxui">UX/UI Design</option>
+                </select>
+
+                <p>Turno Preferencial:</p>
+                <label><input type="radio" name="turno" value="manha" required> Manhã</label>
+                <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+                <label><input type="radio" name="turno" value="noite"> Noite</label>
+
+                <p>Tópicos de Interesse:</p>
+                <label><input type="checkbox" name="topico" value="html"> HTML</label>
+                <label><input type="checkbox" name="topico" value="css"> CSS</label>
+                <label><input type="checkbox" name="topico" value="js"> JavaScript</label>
+                <label><input type="checkbox" name="topico" value="react"> React</label>
+                <label><input type="checkbox" name="topico" value="node"> Node.js</label>
+
+                <label for="comentarios">Comentários adicionais:</label>
+                <textarea id="comentarios" name="comentarios" rows="4" maxlength="300" minlength="5"
+                          placeholder="Escreva algo sobre suas expectativas..."></textarea>
+            </fieldset>
+
+            <button type="submit">Enviar Inscrição</button>
+        </form>
+
+    </main>
+</body>
+</html>
